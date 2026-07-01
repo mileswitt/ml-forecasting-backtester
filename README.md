@@ -4,6 +4,10 @@ This project is a small forecasting and backtesting toolkit for experimenting wi
 
 It intentionally keeps the core implementation dependency-light so it is easy to run and explain in interviews. The model layer includes simple baselines and a pure-Python linear regression model; the README documents where TensorFlow or scikit-learn models would plug in for a larger version.
 
+## Project Status
+
+Portfolio prototype. The feature engineering, model interface, backtesting engine, demo script, and tests are implemented. External market-data API ingestion is documented as a next step.
+
 ## What It Demonstrates
 
 - Data ingestion and feature engineering
